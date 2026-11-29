@@ -1,6 +1,6 @@
 export default function FeaturesGrid() {
   return (
-    <div className="features-grid grid  grid-cols-3 gap-1">
+    <div className="features-grid grid  md:grid-cols-3 gap-1">
       <div className="feature-card cursor-pointer  m-2 bg-white shadow-md hover:shadow-xl rounded-2xl p-3 transition-shadow duration-300 border border-gray-100">
         <div className="icon">👨‍⚕️</div>
         <h3>Verified & Trusted Doctors</h3>
