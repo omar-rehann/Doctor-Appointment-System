@@ -11,7 +11,7 @@ function Footer() {
           {/* Logo + About */}
           <div>
            <h2 className="text-2xl font-bold mb-4">Doctor Appointments</h2>
-<p className="text-gray-600 text-sm leading-6">
+<p className="text-gray-200 text-sm leading-6">
   Book your appointment with ease and confidence. 
   Our dedicated medical team is committed to providing 
   personalized care and ensuring your health is always 
