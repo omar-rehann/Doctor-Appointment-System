@@ -1,10 +1,6 @@
 "use client"
 import Table from 'react-bootstrap/Table';
 import { useState, useEffect } from 'react';
-import Swal from 'sweetalert2';
-import Button from 'react-bootstrap/Button';
-import Modal from 'react-bootstrap/Modal';
-
 function Showdoctor() {
 
 

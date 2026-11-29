@@ -25,7 +25,7 @@ function Showspe(){
           const [allSpecialties, setall] = useState([]);
           useEffect(() => {
             async function getSpecialties() {
-              const result = await fetch("http://localhost:4000/admin/opreation/showSpecialties");
+              const result = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/admin/opreation/showSpecialties`);
               const final = await result.json();
               setall(final.data);
             }
@@ -36,7 +36,7 @@ function Showspe(){
           const deleteitem = async (id) => {
             try {
               const response = await fetch(
-                `http://localhost:4000/admin/opreation/deleteSpecialties/${id}`,
+                `${process.env.NEXT_PUBLIC_API_URL}/admin/opreation/deleteSpecialties/${id}`,
                 { method: "DELETE" }
               );
               let data = await response.json();
@@ -67,7 +67,7 @@ function Showspe(){
         
             try {
               const response = await fetch(
-                `http://localhost:4000/admin/opreation/editSpecialties/${editId}`,
+                `${process.env.NEXT_PUBLIC_API_URL}/admin/opreation/editSpecialties/${editId}`,
                 {
                   method: "POST",
                   body: formdata

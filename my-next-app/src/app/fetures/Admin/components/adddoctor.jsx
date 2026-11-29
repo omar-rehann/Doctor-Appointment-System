@@ -11,8 +11,6 @@ function AddDoctor(){
     const [date,setdata]=useState('');
    const [specialty, setspecialty] = useState('Dentistry');
 const [experience, setexperience] = useState('1 Year');
-
-
     const[degree,setdegree]=useState('');
     console.log(name,email,pass,image,about,address,date,specialty,degree,experience)
    async function senddatadoctor(e){

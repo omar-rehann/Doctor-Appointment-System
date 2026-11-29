@@ -6,7 +6,7 @@ function  Doctor(){
     const [doctor,setdoctor]=useState([]);
     useEffect(()=>{
         async function getdoctor() {
-           const data = await fetch("http://localhost:4000/admin/opreation/showdoctor");
+           const data = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/admin/opreation/showdoctor`);
             let result=await data.json();
             setdoctor(result.data);
         }

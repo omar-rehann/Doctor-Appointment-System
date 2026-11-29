@@ -6,7 +6,7 @@ function  Services(){
     const [services,setservices]=useState([]);
     useEffect(()=>{
         async function getservices() {
-            let data=await fetch("http://localhost:4000/admin/opreation/showservice");
+            let data=await fetch(`${process.env.NEXT_PUBLIC_API_URL}/admin/opreation/showservice`);
             let result=await data.json();
             setservices(result.data);
         }

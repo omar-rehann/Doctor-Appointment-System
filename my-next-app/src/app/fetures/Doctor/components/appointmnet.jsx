@@ -1,7 +1,6 @@
 "use client"
 import Table from 'react-bootstrap/Table';
 import { useState,useEffect } from 'react';
-import Swal from 'sweetalert2';
 
 function Allappointemt(){
   const [Allappointemt,setappointments]=useState([]);

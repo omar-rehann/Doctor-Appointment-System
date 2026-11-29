@@ -28,7 +28,7 @@ function  Showser(){
       const [allservicce, setall] = useState([]);
       useEffect(() => {
         async function getservice() {
-          const result = await fetch("http://localhost:4000/admin/opreation/showservice");
+          const result = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/admin/opreation/showservice`);
           const final = await result.json();
           setall(final.data);
         }
@@ -39,7 +39,7 @@ function  Showser(){
       const deleteitem = async (id) => {
         try {
           const response = await fetch(
-            `http://localhost:4000/admin/opreation/deleteservice/${id}`,
+            `${process.env.NEXT_PUBLIC_API_URL}/admin/opreation/deleteservice/${id}`,
             { method: "DELETE" }
           );
           let data = await response.json();
@@ -71,7 +71,7 @@ function  Showser(){
     
         try {
           const response = await fetch(
-            `http://localhost:4000/admin/opreation/editservice/${editId}`,
+           `${process.env.NEXT_PUBLIC_API_URL}/admin/opreation/editservice/${editId}`,
             {
               method: "POST",
               body: formdata

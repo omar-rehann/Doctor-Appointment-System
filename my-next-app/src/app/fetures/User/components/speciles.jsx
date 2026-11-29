@@ -7,7 +7,7 @@ function Speclices(){
     useEffect(()=>{
 
         async function getspecialties(){
-          let data = await fetch("http://localhost:4000/admin/opreation/showSpecialties");
+          let data = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/admin/opreation/showSpecialties`);
             let result=await data.json();
             setspecialties(result.data)
         }

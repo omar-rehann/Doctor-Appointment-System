@@ -43,7 +43,7 @@ function Showdoctor() {
   const [alldocotr, setall] = useState([]);
   useEffect(() => {
     async function getdoctor() {
-      const result = await fetch("http://localhost:4000/admin/opreation/showdoctor");
+      const result = await fetch( `${process.env.NEXT_PUBLIC_API_URL}/admin/opreation/showdoctor`);
       const final = await result.json();
       setall(final.data);
     }
@@ -54,7 +54,7 @@ function Showdoctor() {
   const deleteitem = async (id) => {
     try {
       const response = await fetch(
-        `http://localhost:4000/admin/opreation/deletedoctor/${id}`,
+        `${process.env.NEXT_PUBLIC_API_URL}/admin/opreation/deletedoctor/${id}`,
         { method: "DELETE" }
       );
       let data = await response.json();
@@ -94,7 +94,7 @@ function Showdoctor() {
 
     try {
       const response = await fetch(
-        `http://localhost:4000/admin/opreation/editdoctor/${editId}`,
+        `${process.env.NEXT_PUBLIC_API_URL}/admin/opreation/editdoctor/${editId}`,
         {
           method: "POST",
           body: formdata
