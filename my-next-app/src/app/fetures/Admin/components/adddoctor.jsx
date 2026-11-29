@@ -67,10 +67,10 @@ if(finaldata.success){
 
 }else{
     Swal.fire({
-    icon: 'error',
-    title: 'Oops...',
-    text: `${finaldata.message}`,
-});
+        icon: 'error',
+        title: 'Oops...',
+        text: `${finaldata.message} - ${finaldata.error || ""}`,
+    });
 }
 console.log("final data",finaldata);
     }
