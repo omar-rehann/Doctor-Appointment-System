@@ -9,8 +9,8 @@ import { useRouter } from "next/navigation";
 function Navbarcomponent() {
     const router = useRouter();
    const logout=()=>{
-    localStorage.removeItem("token");
-    router.push("http://localhost:3000/")
+  localStorage.removeItem("token");
+router.push("/");
   }
   return (
     <>
