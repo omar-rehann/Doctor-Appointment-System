@@ -95,7 +95,7 @@ console.log("final data",finaldata);
             <div className="content">
               <div className="fromadddoctor  p-4 w-full">
 
-    <div className="bg-white p-6 sm:p-8 border border-gray-200 rounded-xl shadow-sm w-full max-w-4xl mx-auto">
+    <div className="bg-white p-6 sm:p-8 border border-gray-200 rounded-xl shadow-sm w-full  ">
         {/* upload image */}
         <div className="flex items-center gap-4 mb-8 text-gray-500">
            <label htmlFor="doc-img">
@@ -249,7 +249,7 @@ console.log("final data",finaldata);
         <button
             type="submit"
             onClick={senddatadoctor}
-            className="bg-primary rounded-full px-8 py-3 mt-6 text-sm font-medium text-white shadow-sm transition hover:opacity-90 active:scale-[0.98]"
+            className="bg-primary mt-2 rounded-full px-8 py-3 mt-6 text-sm font-medium text-white shadow-sm transition hover:opacity-90 active:scale-[0.98]"
         >
             Add doctor
         </button>
