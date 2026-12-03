@@ -76,7 +76,7 @@ console.log("final data",finaldata);
     }
     return(
         <>
-        <div className="adddoctor">
+       <div className="adddoctor">
             <div className="container">
     <h4
   className="
@@ -95,12 +95,12 @@ console.log("final data",finaldata);
             <div className="content">
               <div className="fromadddoctor  p-4 w-full">
 
-    <div className="bg-white  p-4 border rounded w-full  m-2">
+    <div className="bg-white p-6 sm:p-8 border border-gray-200 rounded-xl shadow-sm w-full max-w-4xl mx-auto">
         {/* upload image */}
         <div className="flex items-center gap-4 mb-8 text-gray-500">
            <label htmlFor="doc-img">
     <img
-        className="w-16 bg-gray-100 rounded-full cursor-pointer"
+        className="w-16 h-16 bg-gray-100 rounded-full cursor-pointer object-cover border-2 border-dashed border-gray-300 hover:border-gray-500 transition"
         src="/upload_area.svg"
         alt="Upload"
     />
@@ -115,14 +115,14 @@ console.log("final data",finaldata);
 
         <div className="flex flex-col lg:flex-row items-start gap-10 text-gray-600">
             {/* left column */}
-            <div className="w-full lg:flex-1 flex flex-col gap-4">
+            <div className="w-full lg:flex-1 flex flex-col gap-5">
                 {/* name doctor */}
-                <div className="flex flex-col gap-1">
-                    <p>Doctor Name</p>
+                <div className="flex flex-col gap-1.5">
+                    <p className="text-sm font-medium text-gray-700">Doctor Name</p>
                     <input
                     onChange={(e)=>setname(e.target.value)}
                     value={name}
-                        className="border rounded px-3 py-2"
+                        className="w-full border border-gray-300 rounded-lg px-3 py-2.5 text-sm text-gray-800 placeholder:text-gray-400 transition hover:border-gray-400 focus:outline-none focus:border-gray-800 focus:ring-2 focus:ring-gray-200"
                         type="text"
                         placeholder="Name"
                         required
@@ -130,12 +130,12 @@ console.log("final data",finaldata);
                 </div>
 
                 {/* email doctor */}
-                <div className="flex flex-col gap-1">
-                    <p>Doctor Email</p>
+                <div className="flex flex-col gap-1.5">
+                    <p className="text-sm font-medium text-gray-700">Doctor Email</p>
                     <input
                     onChange={(e)=>setemial(e.target.value)}
                     value={email}
-                        className="border rounded px-3 py-2"
+                        className="w-full border border-gray-300 rounded-lg px-3 py-2.5 text-sm text-gray-800 placeholder:text-gray-400 transition hover:border-gray-400 focus:outline-none focus:border-gray-800 focus:ring-2 focus:ring-gray-200"
                         type="email"
                         placeholder="Email"
                         required
@@ -143,12 +143,12 @@ console.log("final data",finaldata);
                 </div>
 
                 {/* password doctor */}
-                <div className="flex flex-col gap-1">
-                    <p>Doctor Password</p>
+                <div className="flex flex-col gap-1.5">
+                    <p className="text-sm font-medium text-gray-700">Doctor Password</p>
                     <input
                     onChange={(e)=>setpass(e.target.value)}
                     value={pass}
-                        className="border rounded px-3 py-2"
+                        className="w-full border border-gray-300 rounded-lg px-3 py-2.5 text-sm text-gray-800 placeholder:text-gray-400 transition hover:border-gray-400 focus:outline-none focus:border-gray-800 focus:ring-2 focus:ring-gray-200"
                         type="password"
                         placeholder="Password"
                         required
@@ -156,9 +156,9 @@ console.log("final data",finaldata);
                 </div>
 
                 {/* experience */}
-                <div className="flex flex-col gap-1">
-                    <p>Experience</p>
-                    <select className="border rounded px-3 py-2" onChange={(e)=>setexperience(e.target.value)}>
+                <div className="flex flex-col gap-1.5">
+                    <p className="text-sm font-medium text-gray-700">Experience</p>
+                    <select className="w-full border border-gray-300 rounded-lg px-3 py-2.5 text-sm text-gray-800 bg-white transition hover:border-gray-400 focus:outline-none focus:border-gray-800 focus:ring-2 focus:ring-gray-200" onChange={(e)=>setexperience(e.target.value)}>
                         <option value="1 Year">1 Year</option>
                         <option value="2 Year">2 Year</option>
                         <option value="3 Year">3 Year</option>
@@ -173,12 +173,12 @@ console.log("final data",finaldata);
                 </div>
 
                 {/* date */}
-                <div className="flex flex-col gap-1">
-                    <p>Date</p>
+                <div className="flex flex-col gap-1.5">
+                    <p className="text-sm font-medium text-gray-700">Date</p>
                     <input
                     onChange={(e)=>setdata(e.target.value)}
                     value={date}
-                        className="border rounded px-3 py-2"
+                        className="w-full border border-gray-300 rounded-lg px-3 py-2.5 text-sm text-gray-800 placeholder:text-gray-400 transition hover:border-gray-400 focus:outline-none focus:border-gray-800 focus:ring-2 focus:ring-gray-200"
                         type="date"
                         placeholder="Record Data"
                         required
@@ -187,11 +187,11 @@ console.log("final data",finaldata);
             </div>
 
             {/* right column */}
-            <div className="w-full lg:flex-1 flex flex-col gap-4">
+            <div className="w-full lg:flex-1 flex flex-col gap-5">
                 {/* specialty */}
-                <div className="flex flex-col gap-1">
-                    <p>Specialty</p>
-                    <select className="border rounded px-3 py-2" onChange={(e)=>setspecialty(e.target.value)}>
+                <div className="flex flex-col gap-1.5">
+                    <p className="text-sm font-medium text-gray-700">Specialty</p>
+                    <select className="w-full border border-gray-300 rounded-lg px-3 py-2.5 text-sm text-gray-800 bg-white transition hover:border-gray-400 focus:outline-none focus:border-gray-800 focus:ring-2 focus:ring-gray-200" onChange={(e)=>setspecialty(e.target.value)}>
                         <option value="Dentistry">Dentistry</option>
                         <option value="Cardiology">Cardiology</option>
                         <option value="Dermatology">Dermatology</option>
@@ -205,11 +205,11 @@ console.log("final data",finaldata);
                 </div>
 
                 {/* degree */}
-                <div className="flex flex-col gap-1">
-                    <p>Degree</p>
+                <div className="flex flex-col gap-1.5">
+                    <p className="text-sm font-medium text-gray-700">Degree</p>
                     <input
                     onChange={(e)=>setdegree(e.target.value)}
-                        className="border rounded px-3 py-2"
+                        className="w-full border border-gray-300 rounded-lg px-3 py-2.5 text-sm text-gray-800 placeholder:text-gray-400 transition hover:border-gray-400 focus:outline-none focus:border-gray-800 focus:ring-2 focus:ring-gray-200"
                         type="text"
                         placeholder="Degree"
                         required
@@ -218,11 +218,11 @@ console.log("final data",finaldata);
                 </div>
 
                 {/* address */}
-                <div className="flex flex-col gap-1">
-                    <p>Address</p>
+                <div className="flex flex-col gap-1.5">
+                    <p className="text-sm font-medium text-gray-700">Address</p>
                     <input
                     onChange={(e)=>setadress(e.target.value)}
-                        className="border rounded px-3 py-2"
+                        className="w-full border border-gray-300 rounded-lg px-3 py-2.5 text-sm text-gray-800 placeholder:text-gray-400 transition hover:border-gray-400 focus:outline-none focus:border-gray-800 focus:ring-2 focus:ring-gray-200"
                         type="text"
                         placeholder="Address line 1"
                         required
@@ -234,11 +234,11 @@ console.log("final data",finaldata);
         </div>
 
         {/* about */}
-        <div className="flex flex-col gap-1 mt-4">
-            <p>About Doctor</p>
+        <div className="flex flex-col gap-1.5 mt-5">
+            <p className="text-sm font-medium text-gray-700">About Doctor</p>
             <textarea
             onChange={(e)=>setabout(e.target.value)}
-                className="w-full px-4 pt-2 border rounded"
+                className="w-full px-3 py-2.5 border border-gray-300 rounded-lg text-sm text-gray-800 placeholder:text-gray-400 transition hover:border-gray-400 focus:outline-none focus:border-gray-800 focus:ring-2 focus:ring-gray-200"
                 placeholder="Write about doctor"
                 rows={5}
                 required
@@ -249,7 +249,7 @@ console.log("final data",finaldata);
         <button
             type="submit"
             onClick={senddatadoctor}
-            className="bg-primary rounded px-5 py-3 mt-4 text-white rounded-full"
+            className="bg-primary rounded-full px-8 py-3 mt-6 text-sm font-medium text-white shadow-sm transition hover:opacity-90 active:scale-[0.98]"
         >
             Add doctor
         </button>
